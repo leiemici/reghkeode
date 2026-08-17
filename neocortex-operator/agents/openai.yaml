@@ -1,0 +1,4 @@
+interface:
+  display_name: "Neocortex Operator"
+  short_description: "Roteia comandos e briefings do Neocortex"
+  default_prompt: "Use $neocortex-operator para escolher, compor e operar com segurança o comando Neocortex adequado."
